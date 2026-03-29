@@ -1,0 +1,13 @@
+{
+  "name": "ai-test-maintenance",
+  "version": "1.0.0",
+  "description": "Playwright tests for playwright.dev using POM pattern",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^22.0.0"
+  }
+}
